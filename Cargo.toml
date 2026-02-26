@@ -1,0 +1,18 @@
+[package]
+name = "hebrew-stemmer"
+version = "0.1.0"
+edition = "2021"
+description = "A lightweight Hebrew stemmer for search engines — prefix/suffix stripping with root protection"
+license = "MIT"
+repository = "https://github.com/RashLabs/hebrew-stemmer"
+keywords = ["hebrew", "stemmer", "nlp", "search", "bm25"]
+categories = ["text-processing", "internationalization"]
+
+[dependencies]
+
+[dev-dependencies]
+criterion = { version = "0.5", features = ["html_reports"] }
+
+[[bench]]
+name = "stemmer_bench"
+harness = false
